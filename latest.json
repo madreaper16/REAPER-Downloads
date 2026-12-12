@@ -1,10 +1,10 @@
 {
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.4.9/REAPER_0.4.9_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd09CbDZsMnp1TzhOYzNZVjNqSk4rTGxqUGxsK1BUUW5yMGN0NFhzYklTRXhrN0NzWHRVSW5aWDhuTHU4U2JjOExpSVZzOHFjTVkvb0ZlMkFWTEc2UXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODE5MzQ3CWZpbGU6UkVBUEVSXzAuNC45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQuOQp4cFNSd2dxdEhTMlIweVV6VERBT0lobFY1Q1NMaVhFb0ZacUhHVkxCYUJHZWFYOWgwczVxSW94OHFxS1lxWXNBd2U0N290bTZSMGxuZnE3R0RyMWxEdz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd05wRzVKNkVoRktqbUtqYW1KN3ozTHpJWEtJUXlUSitReWJ3TGRrQWR2R1V0YlZ1eFBqSVg3aVJDK1ZNN2tpZFZmZWdjY3lkMWZGaWVON3B4dnBBcUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE5MTU1CWZpbGU6UkVBUEVSXzAuNC4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEwCnVQWUFwQTdjZWowbHBwbEU3ZUNTSUh1a21jOU92K00vb2k1RGJlcFBqNUNIL3h1eDU1dk40OFFwcXRQNE9FdWRUU0NvaHk3YnE3VTZCbUhyZEpPOUN3PT0K",
+      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.4.10/REAPER_0.4.10_x64-setup.exe"
     }
   },
-  "notes": "Added in-app updates and unified the REAPER icon across Windows and the app.",
-  "version": "0.4.9"
+  "notes": "Find missing IGDB covers across your library and review unmatched titles by edition. Searches work without a Twitch account. Saved matches carry over after restart.",
+  "version": "0.4.10"
 }
