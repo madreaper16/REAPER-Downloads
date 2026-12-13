@@ -1,10 +1,10 @@
 {
+  "notes": "Make It Yours adds Loadouts in Details, Showcase on Home, and Living Library and Couch Mode in Themes. Finish your sessions and export a portable backup before upgrading.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd0Y5MkJrKzhQQ0tBd3doQkRQc3FFNk0xTzJOeXBvck9xK1JOcWNmRXNWeXN1akdvdmVidDA4UUZ2TEowVEtkUk54ZVNDckhrVU9RK3Q3RldVTG5WMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQxNzM2CWZpbGU6UkVBUEVSXzAuMTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4wCnRYN0hWcjg3dVRNOVRNd1VrU0pabUZjaE4zK21UYnNMdTdNRmRTSUoveFRRN2dtb1pMTnRmTmJlVExmT0JWalpwT1BKRVBLR0dmMzVDS1J5UmxmMEJRPT0K",
-      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.10.0/REAPER_0.10.0_x64-setup.exe"
+      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.11.0/REAPER_0.11.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd0NMM3U4enFLQ0ZScTNPWEV4UFhqZ3pDWVJNaXEwa3JpWnErSGxLSUR2c3ZsZUFUNjhtcjdDU3puQTdpZFBFQUI1OU9xMytIMXNKSS81ZWlNSGR0SUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ0MDUzCWZpbGU6UkVBUEVSXzAuMTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMS4wCjIyOEhyM1BwM2tMcGNqUStqbUxmc1FKeHRneEdjNVNjUGlrMTBwRGFoUW9UZlV4NGlHWk5FUFRSWThMZ2kzSmVnbkJNLzV0OUtSaE9YZURvVTA4N0FBPT0K"
     }
   },
-  "notes": "REAPER 0.10.0 brings Recall journals, Roulette, a Game Night shortlist, the Backlog board and a guided tour. Finish any running games and export a portable backup before updating. New format 16 backups require 0.10.0 or later.",
-  "version": "0.10.0"
+  "version": "0.11.0"
 }

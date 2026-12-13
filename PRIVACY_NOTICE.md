@@ -1,8 +1,10 @@
 # REAPER privacy notice
 
-This notice applies to REAPER public previews 0.4.6 through 0.10.0 by MadReaper16.
+This notice applies to REAPER public previews 0.4.6 through 0.11.0 by MadReaper16.
 
 ## Data on your PC
+
+In 0.11.0, this PC stores loadout names, app and folder paths, game arguments, wallpaper and controller preferences outside portable backups. Avoid putting secrets in arguments. Desktop shortcuts include a profile identifier. Delete unwanted shortcuts separately. Showcase prepares cards locally and writes a PNG only when you choose to save. Check visible titles, statistics and any images you added before sharing.
 
 In 0.10.0, journal entries, resized screenshots, playthrough names, objectives, ratings, reviews and backlog progress stay in the local library and are included in portable and safety backups. Protect these archives. Removing an entry clears its progress on this PC but does not erase existing backups. Clearing activity does not delete your notes. Goals, purchase reminders and recap preferences stay on this device. Roulette matches pasted Game Night titles in memory without sending them to other players.
 

@@ -2,11 +2,11 @@
 
 Organize and launch your PC games from one local library on Windows 11 x64. Search your games, choose covers, create smart collections and customize Home. Provider account features are free.
 
-[Download the 0.10.0 public release candidate](https://github.com/madreaper16/REAPER-Downloads/releases/tag/v0.10.0) · [Report an issue](https://github.com/madreaper16/REAPER-Downloads/issues) · [Email support](mailto:madreaper016@gmail.com)
+[Download the 0.11.0 public release candidate](https://github.com/madreaper16/REAPER-Downloads/releases/tag/v0.11.0) · [Report an issue](https://github.com/madreaper16/REAPER-Downloads/issues) · [Email support](mailto:madreaper016@gmail.com)
 
 Thank you for downloading REAPER! I built it because I wanted one place to pick a game and start playing, no matter which store it came from. I’m glad you’re giving it a spot on your PC.
 
-The best way to test 0.10.0 is to use it on a normal game night. If you find a shortcut you love, a setting that’s hard to find, or a game that won’t launch, I’d love to hear about it.
+The best way to test 0.11.0 is to use it on a normal game night. If you find a shortcut you love, a setting that’s hard to find, or a game that won’t launch, I’d love to hear about it.
 
 — MadReaper16
 
@@ -21,13 +21,15 @@ Choose the Windows x64 setup executable. Windows may show an unknown publisher w
 - **Missing a cover or seeing two copies?** Check the game edition and launch entry before grouping titles. Use **Library → Review duplicates** for possible matches. You can also choose your own cover.
 - **Looking for the window?** REAPER minimizes to the system tray by default. Open it again to bring the same window back.
 
-## Things to try in 0.10.0
+## Things to try in 0.11.0
 
 Keep new backups private. They can include journal notes and screenshots. Format 16 needs REAPER 0.10.0 or later.
 
-- Save a next objective in Details → Recall. Reopen the game’s journal and check your notes.
-- Try Roulette with a Game Night shortlist. Paste one title per line and spin.
-- Move a game between Backlog shelves and set a monthly goal.
+- Details → Loadouts. Save named launch profiles with up to six local app or folder steps. Arrange them with Move up and wait up to 30 seconds after each. Manual and folder games accept one argument per line. Leave out passwords. Only launch trusted files. Shortcuts open the profile for review.
+- Themes → Living Library. Choose Harvest or Frost, complete a game to unlock Aurora, try artwork accents and animated glow, or add a Home wallpaper. Adjust the banner size here and the grid under Customize Home.
+- Couch Mode. Press F11 or use the top bar. A standard controller uses the left stick or D-pad to move, A to select, B to go back and Start for fullscreen. Adjust the stick threshold and startup behavior in Themes. Text entry and Windows file dialogs may require a keyboard or mouse.
+- Home → Showcase. Choose a desktop, square or story PNG. Enable titles or local session statistics only if you want to share them. Choose exclusions and attach images you have permission to share. REAPER does not export provider covers. Save under a new filename.
+- Loadouts, wallpaper and controller options are stored locally outside portable backups. Remove profiles before removing or moving a game. Delete unwanted desktop shortcuts separately.
 
 - Launch a favorite game. Did the right store, game and edition open? Did a notification interrupt play?
 - Pick a custom cover, favorite a game or save a filter. Close REAPER completely and reopen it. Did your changes stick?
