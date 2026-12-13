@@ -1,8 +1,10 @@
 # REAPER privacy notice
 
-This notice applies to REAPER public previews 0.4.6 through 0.9.0 by MadReaper16.
+This notice applies to REAPER public previews 0.4.6 through 0.10.0 by MadReaper16.
 
 ## Data on your PC
+
+In 0.10.0, journal entries, resized screenshots, playthrough names, objectives, ratings, reviews and backlog progress stay in the local library and are included in portable and safety backups. Protect these archives. Removing an entry clears its progress on this PC but does not erase existing backups. Clearing activity does not delete your notes. Goals, purchase reminders and recap preferences stay on this device. Roulette matches pasted Game Night titles in memory without sending them to other players.
 
 REAPER keeps its library database on your PC. It can contain settings, scan folders, game titles and launch paths, collections, tags, saved searches and filters, Home layout, favorites, and local activity history. A library carried over from another build can also contain previously imported Steam titles or catalog matches. You can turn off local play-session tracking or clear local activity in Settings.
 

@@ -2,11 +2,11 @@
 
 Organize and launch your PC games from one local library on Windows 11 x64. Search your games, choose covers, create smart collections and customize Home. Provider account features are free.
 
-[Download the 0.9.0 public release candidate](https://github.com/madreaper16/REAPER-Downloads/releases/tag/v0.9.0) · [Report an issue](https://github.com/madreaper16/REAPER-Downloads/issues) · [Email support](mailto:madreaper016@gmail.com)
+[Download the 0.10.0 public release candidate](https://github.com/madreaper16/REAPER-Downloads/releases/tag/v0.10.0) · [Report an issue](https://github.com/madreaper16/REAPER-Downloads/issues) · [Email support](mailto:madreaper016@gmail.com)
 
 Thank you for downloading REAPER! I built it because I wanted one place to pick a game and start playing, no matter which store it came from. I’m glad you’re giving it a spot on your PC.
 
-The best way to test 0.9.0 is to use it on a normal game night. If you find a shortcut you love, a setting that’s hard to find, or a game that won’t launch, I’d love to hear about it.
+The best way to test 0.10.0 is to use it on a normal game night. If you find a shortcut you love, a setting that’s hard to find, or a game that won’t launch, I’d love to hear about it.
 
 — MadReaper16
 
@@ -17,13 +17,17 @@ Choose the Windows x64 setup executable. Windows may show an unknown publisher w
 ## Before you play
 
 - **Upgrading?** Finish your game session, then choose **Settings → Data & Privacy → Portable backup → Export backup**. Keep the ZIP somewhere safe. It saves your REAPER library and preferences. Back up game saves separately.
-- **Starting fresh?** An empty library is normal. Open **Discover** to scan for installed games and choose what to import. Steam sign-in is optional. Steam privacy settings can affect which owned games appear.
+- **Starting fresh?** Follow the guided tour or skip it. Replay it from Settings → Take a tour. Open **Discover** to scan for installed games and choose what to import. Steam sign-in is optional. Steam privacy settings can affect which owned games appear.
 - **Missing a cover or seeing two copies?** Check the game edition and launch entry before grouping titles. Use **Library → Review duplicates** for possible matches. You can also choose your own cover.
 - **Looking for the window?** REAPER minimizes to the system tray by default. Open it again to bring the same window back.
 
-## Things to try in 0.9.0
+## Things to try in 0.10.0
 
-Pick whatever fits your setup. Even one observation helps.
+Keep new backups private. They can include journal notes and screenshots. Format 16 needs REAPER 0.10.0 or later.
+
+- Save a next objective in Details → Recall. Reopen the game’s journal and check your notes.
+- Try Roulette with a Game Night shortlist. Paste one title per line and spin.
+- Move a game between Backlog shelves and set a monthly goal.
 
 - Launch a favorite game. Did the right store, game and edition open? Did a notification interrupt play?
 - Pick a custom cover, favorite a game or save a filter. Close REAPER completely and reopen it. Did your changes stick?

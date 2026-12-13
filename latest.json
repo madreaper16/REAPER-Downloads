@@ -1,10 +1,10 @@
 {
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd1BHcCtOQ0gyUWd4YWJLOVoySXl4TENDMGJYSGhPZUJ4OVZFdE4rN0M4YStSUEhwZTc4VkZnY3R5eUgwaUNyeWMzK3hKQ2ExUDFva1E3N2ZQK3NjaWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTI2ODE5CWZpbGU6UkVBUEVSXzAuOS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMAo5YVp1NlBlMnBDOVdZVTEzdEhJZkQxKzdQY0YvMVZrUTB2TzAwWnQxSUR5bmR3UnZmUjZnd25JZTVFRWxPMDUwdFZHcEd2c2xYdkVVbVNCNnlTZ3REZz09Cg==",
-      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.9.0/REAPER_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd0Y5MkJrKzhQQ0tBd3doQkRQc3FFNk0xTzJOeXBvck9xK1JOcWNmRXNWeXN1akdvdmVidDA4UUZ2TEowVEtkUk54ZVNDckhrVU9RK3Q3RldVTG5WMmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQxNzM2CWZpbGU6UkVBUEVSXzAuMTAuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMC4wCnRYN0hWcjg3dVRNOVRNd1VrU0pabUZjaE4zK21UYnNMdTdNRmRTSUoveFRRN2dtb1pMTnRmTmJlVExmT0JWalpwT1BKRVBLR0dmMzVDS1J5UmxmMEJRPT0K",
+      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.10.0/REAPER_0.10.0_x64-setup.exe"
     }
   },
-  "version": "0.9.0",
-  "notes": "REAPER 0.9.0 release candidate adds tags, smart collections, Home customization, shortcut review, tray controls, notifications, recovery and faster large-library browsing. Back up your library before upgrading."
+  "notes": "REAPER 0.10.0 brings Recall journals, Roulette, a Game Night shortlist, the Backlog board and a guided tour. Finish any running games and export a portable backup before updating. New format 16 backups require 0.10.0 or later.",
+  "version": "0.10.0"
 }
