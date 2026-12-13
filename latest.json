@@ -1,10 +1,10 @@
 {
-  "version": "0.4.11",
-  "notes": "Connect Steam in Discover to import visible owned games, including uninstalled titles. View playtime and achievements for free. Remove individual library entries from Details without uninstalling games.",
+  "notes": "REAPER now finds covers for new imports. Choose custom artwork in Details, keep downloaded covers offline, and review uncertain matches in Library. Manage automatic searches in Settings > Game Library.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.4.11/REAPER_0.4.11_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd0RmamJqVSt2MEY3d2ZlRWk3dnM3Nis5eER3YnI0SlI3TXNPL0VTN0ViRkpOQU83cm9yNzUwWmdPaWJ1Mm5zenpIMjJxcjhLYkwyUmxRKzRjVm5scGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIxNzQxCWZpbGU6UkVBUEVSXzAuNC4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjExClRoYmY1aUs4djVjK3hQRGxGN0oraTdqWlpCempPb0RLdGd6TlVQMTZ0V25QTkhHczg4eXlUZG9VZHdscFNkNlFvUVB4a3hHbVpJMTN0T2dkMkQxcURnPT0K"
+      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.5.0/REAPER_0.5.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd0swZUdXTUlVSjdSd2FaaXNWNU9jS05mRTN2bVJrenhYdjZyeEJlWVJRZFcvZHVhNHMzS0FJOFlGZE80R0h0bHJkeHNGb0lpY1Y0OEZhNkpLVDVlU0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIzMDEyCWZpbGU6UkVBUEVSXzAuNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMApQL3hnZHFWakFUbDFSL29SV2cxSUR4RkM4Vy9IazN5Y0l4b3piYVRITlBJY1Q5eFJmRUh5M0hLTGxLeUorbTkwUlZlWm4vSGgrVFJkUjlJeXYrekZDUT09Cg=="
     }
-  }
+  },
+  "version": "0.5.0"
 }
