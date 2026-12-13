@@ -1,10 +1,10 @@
 {
+  "version": "0.4.11",
+  "notes": "Connect Steam in Discover to import visible owned games, including uninstalled titles. View playtime and achievements for free. Remove individual library entries from Details without uninstalling games.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd05wRzVKNkVoRktqbUtqYW1KN3ozTHpJWEtJUXlUSitReWJ3TGRrQWR2R1V0YlZ1eFBqSVg3aVJDK1ZNN2tpZFZmZWdjY3lkMWZGaWVON3B4dnBBcUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTE5MTU1CWZpbGU6UkVBUEVSXzAuNC4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEwCnVQWUFwQTdjZWowbHBwbEU3ZUNTSUh1a21jOU92K00vb2k1RGJlcFBqNUNIL3h1eDU1dk40OFFwcXRQNE9FdWRUU0NvaHk3YnE3VTZCbUhyZEpPOUN3PT0K",
-      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.4.10/REAPER_0.4.10_x64-setup.exe"
+      "url": "https://github.com/madreaper16/REAPER-Downloads/releases/download/v0.4.11/REAPER_0.4.11_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWnBxcDEvTnEvd0RmamJqVSt2MEY3d2ZlRWk3dnM3Nis5eER3YnI0SlI3TXNPL0VTN0ViRkpOQU83cm9yNzUwWmdPaWJ1Mm5zenpIMjJxcjhLYkwyUmxRKzRjVm5scGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTIxNzQxCWZpbGU6UkVBUEVSXzAuNC4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjExClRoYmY1aUs4djVjK3hQRGxGN0oraTdqWlpCempPb0RLdGd6TlVQMTZ0V25QTkhHczg4eXlUZG9VZHdscFNkNlFvUVB4a3hHbVpJMTN0T2dkMkQxcURnPT0K"
     }
-  },
-  "notes": "Find missing IGDB covers across your library and review unmatched titles by edition. Searches work without a Twitch account. Saved matches carry over after restart.",
-  "version": "0.4.10"
+  }
 }
