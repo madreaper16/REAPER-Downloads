@@ -1,10 +1,43 @@
-# REAPER Downloads
+# REAPER by MadReaper16
 
-REAPER is a free Windows game launcher by **MadReaper16**.
+Organize and launch your PC games from one local library on Windows 11 x64. Search your games, choose covers, create smart collections and customize Home. Provider account features are free.
 
-- [Download REAPER](https://github.com/madreaper16/REAPER-Downloads/releases)
-- [Report a problem](https://github.com/madreaper16/REAPER-Downloads/issues)
-- [Privacy notice](PRIVACY_NOTICE.md)
-- [Installer terms](INSTALLER_TERMS.md)
+[Download the 0.9.0 public release candidate](https://github.com/madreaper16/REAPER-Downloads/releases/tag/v0.9.0) · [Report an issue](https://github.com/madreaper16/REAPER-Downloads/issues) · [Email support](mailto:madreaper016@gmail.com)
 
-This repository hosts the Windows installer and issue tracker. For private support, email **madreaper016@gmail.com**. GitHub issues are public.
+Thank you for downloading REAPER! I built it because I wanted one place to pick a game and start playing, no matter which store it came from. I’m glad you’re giving it a spot on your PC.
+
+The best way to test 0.9.0 is to use it on a normal game night. If you find a shortcut you love, a setting that’s hard to find, or a game that won’t launch, I’d love to hear about it.
+
+— MadReaper16
+
+## Installing on Windows 11 x64
+
+Choose the Windows x64 setup executable. Windows may show an unknown publisher warning. In-app updates verify the installer with REAPER's updater signing key.
+
+## Before you play
+
+- **Upgrading?** Finish your game session, then choose **Settings → Data & Privacy → Portable backup → Export backup**. Keep the ZIP somewhere safe. It saves your REAPER library and preferences. Back up game saves separately.
+- **Starting fresh?** An empty library is normal. Open **Discover** to scan for installed games and choose what to import. Steam sign-in is optional. Steam privacy settings can affect which owned games appear.
+- **Missing a cover or seeing two copies?** Check the game edition and launch entry before grouping titles. Use **Library → Review duplicates** for possible matches. You can also choose your own cover.
+- **Looking for the window?** REAPER minimizes to the system tray by default. Open it again to bring the same window back.
+
+## Things to try in 0.9.0
+
+Pick whatever fits your setup. Even one observation helps.
+
+- Launch a favorite game. Did the right store, game and edition open? Did a notification interrupt play?
+- Pick a custom cover, favorite a game or save a filter. Close REAPER completely and reopen it. Did your changes stick?
+- If you use Steam, check whether your library still loads after restarting REAPER. Look for missing titles or games marked installed on the wrong drive.
+- Try waking your PC from sleep or moving REAPER between monitors. Watch for clipped buttons, blurry text or a window that opens off-screen.
+
+## Share feedback
+
+For suggestions or a quick note, choose **Settings → Help & Support → Contact Us**. For a bug, choose **Report a Problem** there. Review the draft, then copy or save it to share. Saving it alone doesn’t send it.
+
+Include your REAPER and Windows versions, what you did, what you expected and what happened. If it involves a game, include its title and store. For example, “I changed a game’s cover. After restarting, Library showed the new art but Home still showed the old cover.”
+
+Before posting publicly, hide personal details and file paths in screenshots. Never share passwords, API keys, sign-in codes or a library backup.
+
+Game information and cover art provided by [IGDB.com](https://www.igdb.com/). REAPER is an independent launcher.
+
+[Privacy notice](PRIVACY_NOTICE.md) · [Installer terms](INSTALLER_TERMS.md)

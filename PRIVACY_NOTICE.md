@@ -1,12 +1,16 @@
 # REAPER privacy notice
 
-This notice applies to REAPER public previews 0.4.6 through 0.5.0 by MadReaper16.
+This notice applies to REAPER public previews 0.4.6 through 0.9.0 by MadReaper16.
 
 ## Data on your PC
 
-REAPER keeps its library database on your PC. It can contain settings, scan folders, game titles and launch paths, collections, favorites, and local activity history. A library carried over from another build can also contain previously imported Steam titles or catalog matches. You can turn off local play-session tracking or clear local activity in Settings.
+REAPER keeps its library database on your PC. It can contain settings, scan folders, game titles and launch paths, collections, tags, saved searches and filters, Home layout, favorites, and local activity history. A library carried over from another build can also contain previously imported Steam titles or catalog matches. You can turn off local play-session tracking or clear local activity in Settings.
 
-Support drafts are kept on this PC. Contact drafts save as you type. Problem-report drafts save when you choose **Save Draft**. You can discard either draft. Portable backups contain the local library and settings, including any saved scan folders, launch paths, and local activity. REAPER writes exports to the location you choose and creates a local safety backup before replacing your library during a restore. Portable backups exclude credentials and support drafts.
+REAPER 0.7.0 remembers window size, position and maximized state locally unless disabled in General. Recovery can preserve damaged settings records or a copy of the original library on this device. Treat those files as personal data.
+
+From 0.7.0, the bell stores up to 100 notifications on this PC, including timestamps, game names and session lengths where applicable. Clear history in the bell. History and device-specific alert and tray preferences are excluded from portable backups. Windows may separately display or retain desktop notifications. Turn these off in Settings → Notifications. Launch with Windows is optional and stores the executable path in the current user’s startup settings.
+
+Support drafts are kept on this PC. Contact drafts save as you type. Problem-report drafts save when you choose **Save Draft**. You can discard either draft. Portable backups contain the local library and settings, including any saved scan folders, launch paths, and local activity. REAPER writes exports to the location you choose and creates a local safety backup before replacing your library during a restore. Portable backups exclude credentials and support drafts. Starting with 0.6.0, your tags, saved searches and filters, smart collection rules and Home layout stay in your library and its backups. When you accept a Windows shortcut, REAPER stores its reviewed executable path. Automatic cover lookup uses the imported title.
 
 ## Connections outside REAPER
 
