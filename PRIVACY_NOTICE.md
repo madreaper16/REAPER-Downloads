@@ -1,8 +1,40 @@
 # REAPER privacy notice
 
-This notice applies to REAPER public previews 0.4.6 through 0.11.0 by MadReaper16.
+Effective December 13, 2026 · Version 2026-12-13.1 · MadReaper16
+
+This covers the REAPER website, Windows previews from 0.4.6 and the separate 0.13.0 Connect test. Connect is optional and free. Public signup is closed. The private online preview is for adults aged 18 and over. We record confirmation and the policy version and time, without requesting a birth date. Contact madreaper016@gmail.com about access, correction, deletion, appeals, suspected underage use or privacy concerns. Never send credentials.
+
+## Connect accounts and security
+
+Cloudflare hosts the Connect service and database and processes network addresses for delivery and rate limiting. To authenticate you and protect accounts, Connect stores a username, random friend code, passkey credential ID and public key, verification metadata, recovery and session hashes, device labels, timestamps and up to 12 recent security events. Passkey private keys and biometric checks stay with your device or passkey provider. Windows Credential Manager holds the local session. Keep your recovery key private.
+
+Sign-in challenges expire after five minutes and pairing codes after three minutes. Sessions last up to 30 days on up to eight devices. Single-use recovery keys expire after one year. Recovery or replacement invalidates older credentials as applicable. Legacy pass sessions last seven days. Retired test pass hashes remain to prevent reuse. Expired access stops even if cleanup waits for a later request.
+
+## Friends and Game Night
+
+Players can find your username and code by exact username or code. Enable code-only discovery to limit new searches. Connect stores profile fields even when hidden, privacy choices, requests, friends, blocks, muted contacts and selected games. Friends see the status, profile card, favorites, titles and installation flags you choose to share. Edit your profile to clear selections or change sharing. Remove or block contacts to end access. Copies already saved by others may remain.
+
+Inviting or joining sends a snapshot of host-specific hashed game titles for comparison. Known titles can be guessed from these hashes. Installation sharing is optional. The service processes matching games, votes, exclusions and results for participants. Room data expires within 12 hours of invitation. Leave or end the session to stop participation earlier. Profile sharing is separate. Invitations may appear in Windows notifications. Local notification history and identifiers used to avoid repeated alerts may remain on the PC.
+
+## Reports and moderation
+
+When you submit a report, Connect stores the category, description, both account codes, reported username, visible friend display name and bio when available, timestamps and case ID. MadReaper16 uses these details, reviewer notes, outcomes and appeals to investigate abuse. No files, diagnostics or library are attached. Reporters see receipt and review status. Affected players see the category, action, case ID and appeal status. Neither receives the other's submission or internal notes.
+
+Reports and appeals are scheduled for removal from active storage 90 days after submission or the latest decision or appeal, including after account deletion. A restriction record with case ID lasts until expiry, reversal or account deletion. Abuse counters reset within 24 hours. Email correspondence is separate from this queue and may remain in mailboxes. Ask support about removal.
+
+## Account controls and deletion
+
+In Friends under Account and security, review activity, revoke sessions, export a JSON summary or delete your account with your passkey and exact username. Recover with your saved key if necessary. Legacy testers can delete under Edit profile with their pass. Deletion immediately removes the active account, profile, friendships, sessions and room participation. It leaves local games, backups, store connections and exported files intact. The report and retired pass exceptions above apply. Cloudflare database recovery history can retain prior records for up to 30 more days. Provider security logs follow provider policies.
+
+## Website measurement
+
+The website counts visits, page views and download clicks by day, version and broad source for up to 400 days. Tab storage tracks referral category and click state until 30 minutes of inactivity. Counters exclude IP addresses, visitor IDs and full referring URLs. Global Privacy Control or Do Not Track skips counting. Cloudflare processes requests for delivery and abuse controls. GitHub tracks downloads separately.
 
 ## Data on your PC
+
+In 0.12.0, Game Night files contain selected game titles and installation flags. Share them privately. Imported lists, local votes and exclusions stay in memory while Together is open. Invitations are copied only on request. Command Center reads local disk and folder sizes on demand. No scans or game history are sent to the website analytics service.
+
+Time Machine keeps up to 100,000 local launch and closed-session records in the library and includes them in portable and safety backups. Disabling session tracking stops recording future session durations. Launch dates still update. Clear local activity to remove tracked history, leaving Recall and completion data intact. Existing backup files remain unchanged. Rewind creates local PNG files with an optional top title.
 
 In 0.11.0, this PC stores loadout names, app and folder paths, game arguments, wallpaper and controller preferences outside portable backups. Avoid putting secrets in arguments. Desktop shortcuts include a profile identifier. Delete unwanted shortcuts separately. Showcase prepares cards locally and writes a PNG only when you choose to save. Check visible titles, statistics and any images you added before sharing.
 
@@ -26,4 +58,4 @@ Support drafts are kept on this PC. Contact drafts save as you type. Problem-rep
 - **Support.** You can review, copy, save, or open an email draft for a message or report. You choose whether to include the REAPER version and Windows build number. Your email service handles the message if you send it, and MadReaper16 receives it. REAPER opens the GitHub issue tracker without attaching or passing your report text. If you post a public issue, anyone may be able to read what you share. Leave credentials and private paths out of support submissions.
 - **Voluntary tips.** Starting in 0.4.8, choosing Support REAPER opens Ko-fi in your browser. Ko-fi and its payment provider handle any payment. REAPER records no clicks, payment details, or tip history.
 
-REAPER does not run analytics or require a REAPER account for the local launcher. External providers apply their own privacy terms. Questions about REAPER’s handling of data can go to madreaper016@gmail.com.
+The desktop launcher does not run usage analytics or require a REAPER account for the local launcher. External providers apply their own privacy terms. Questions about REAPER’s handling of data can go to madreaper016@gmail.com.
