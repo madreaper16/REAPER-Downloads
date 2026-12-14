@@ -1,6 +1,6 @@
 # REAPER privacy notice
 
-Effective December 13, 2026 · Version 2026-12-13.1 · MadReaper16
+Effective December 13, 2026 · Version 2026-12-13.2 · MadReaper16
 
 This covers the REAPER website, Windows previews from 0.4.6 and the separate 0.13.0 Connect test. Connect is optional and free. Public signup is closed. The private online preview is for adults aged 18 and over. We record confirmation and the policy version and time, without requesting a birth date. Contact madreaper016@gmail.com about access, correction, deletion, appeals, suspected underage use or privacy concerns. Never send credentials.
 
@@ -11,6 +11,10 @@ Cloudflare hosts the Connect service and database and processes network addresse
 Sign-in challenges expire after five minutes and pairing codes after three minutes. Sessions last up to 30 days on up to eight devices. Single-use recovery keys expire after one year. Recovery or replacement invalidates older credentials as applicable. Legacy pass sessions last seven days. Retired test pass hashes remain to prevent reuse. Expired access stops even if cleanup waits for a later request.
 
 ## Friends and Game Night
+
+Optional avatars and banners are cropped and converted to small pixel grids on the PC. Connect receives the pixels when you save, including for private profiles. It does not need the original files, names or camera metadata. Enable profile card sharing to show images to friends. Clear an image and save to remove the active copy. Avoid personal or identifying images.
+
+Live presence and current game sharing are separate opt-ins. When enabled, the app refreshes availability while signed in. A tracked game title can be sent to Cloudflare and shown to friends. Live state is held in service memory and stops showing within 35 seconds of the last refresh. Manual status can stay visible after closing REAPER. Off and Invisible hide both. Ready responses and optional start times belong to the current Game Night round. Alerts follow local settings.
 
 Players can find your username and code by exact username or code. Enable code-only discovery to limit new searches. Connect stores profile fields even when hidden, privacy choices, requests, friends, blocks, muted contacts and selected games. Friends see the status, profile card, favorites, titles and installation flags you choose to share. Edit your profile to clear selections or change sharing. Remove or block contacts to end access. Copies already saved by others may remain.
 
