@@ -1,6 +1,6 @@
 # REAPER Community Guidelines
 
-Effective December 13, 2026 · Version 2026-12-13.2 · MadReaper16
+Effective December 13, 2026 · Version 2026-12-13.3 · MadReaper16
 
 REAPER Connect is an optional, free private preview for adults aged 18 and over. You can use the local launcher without an account. Use a sample name and test data during the preview.
 
