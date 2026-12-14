@@ -1,6 +1,6 @@
 # REAPER Community Guidelines
 
-Effective December 13, 2026 · Version 2026-12-13.1 · MadReaper16
+Effective December 13, 2026 · Version 2026-12-13.2 · MadReaper16
 
 REAPER Connect is an optional, free private preview for adults aged 18 and over. You can use the local launcher without an account. Use a sample name and test data during the preview.
 
@@ -10,7 +10,7 @@ Respect declined requests, blocks and requests to stop. No harassment, hateful a
 
 ## Protect players and their data
 
-Keep names, profiles, shared titles and invitations safe for others. No sexual, exploitative, illegal or graphic harmful content. Never solicit or share abusive material involving minors. Do not share private information, publish another player's library, scrape profiles or try to identify games someone chose to keep private.
+Keep names, profile images, profiles, shared titles and invitations safe for others. No sexual, exploitative, illegal or graphic harmful content. Never solicit or share abusive material involving minors. Do not share private information, publish another player's library, scrape profiles or try to identify games someone chose to keep private.
 
 Use your own account. No impersonation, scams, malicious links, credential requests or attempts to access another person's account. Never send a passkey, recovery key, private pass or pairing code to anyone, including support.
 
