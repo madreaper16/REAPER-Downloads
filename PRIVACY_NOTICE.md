@@ -1,8 +1,16 @@
 # REAPER privacy notice
 
-Effective December 13, 2026 · Version 2026-12-13.2 · MadReaper16
+Effective December 13, 2026 · Version 2026-12-13.3 · MadReaper16
 
-This covers the REAPER website, Windows previews from 0.4.6 and the separate 0.13.0 Connect test. Connect is optional and free. Public signup is closed. The private online preview is for adults aged 18 and over. We record confirmation and the policy version and time, without requesting a birth date. Contact madreaper016@gmail.com about access, correction, deletion, appeals, suspected underage use or privacy concerns. Never send credentials.
+This covers the REAPER website, Windows previews from 0.4.6 and the separate 0.13.0 Connect test. Connect is optional and free. Public signup is closed. The private online preview is for adults aged 18 and over. We record confirmation and the policy version and time, without requesting a birth year. Contact madreaper016@gmail.com about access, correction, deletion, appeals, suspected underage use or privacy concerns. Never send credentials.
+
+## Private email and Google sign-in
+
+Invited testers can create a profile using Firebase Authentication. Email and password go directly to Firebase, which handles verification and password reset messages. Google sign-in uses your browser and a temporary local return address on this PC. REAPER sends the sign-in token to Connect for verification. We do not store your password in Connect. Passkeys are optional for these accounts.
+
+Cloudflare stores your Firebase identifier, verified email, name, username, password change timestamp and optional birthday month and day. The birthday is reserved for future surprises. Friends can discover your username. Your email, private name and birthday are included in your own account export and stay hidden from other players. A hash of the invited email limits private registration.
+
+Delete a linked profile in Friends under Account and security by confirming the username and authenticating again with Firebase. This requests deletion of the Firebase login and active Connect profile. A Firebase login may exist before profile creation finishes. Contact support if signup or deletion is interrupted. For a lost password use Forgot password, then sign in again to invalidate older Connect sessions. Sign out everywhere to revoke devices immediately. Provider retention policies and the exceptions below apply.
 
 ## Connect accounts and security
 
